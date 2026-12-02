@@ -7,32 +7,29 @@
 const CONFIG={
   herName:'Odi',              // nama dia (karakter yang dimainkan)
   hisName:'Ebie',              // namamu (karakter yang menunggu di puncak)
-  title:'Happy 9 Bulan 💖',
-  subtitle:'Pelukan jarak jauh dari Ebie',
-  intro:'Odi, kumpulkan semua hati kenangan, hindari lava, lalu temui seseorang yang sudah menunggumu di puncak.',
-  npcSay:'Akhirnya ketemu juga~ 💕',
-  skyline:'Happy 9 Bulan!',
-  checkpoints:['Awal cerita kita','Sembilan bulan bersama','Hampir ketemu...'],
-  hearts:[
-    'Walau jauh, kamu selalu terasa dekat.',
-    'Makasih sudah sabar menunggu, Odi.',
-    'Aku suka banget cara kamu ketawa, bahkan lewat layar.',
-    'Jarak cuma angka. Hatiku tetap ke arahmu.',
-    'Setiap telepon sama kamu adalah bagian terbaik hariku.',
-    'Terima kasih sudah selalu mendukungku, dari jauh sekalipun.',
-    'Hal-hal kecil darimu selalu jadi yang terbaik di hariku.',
-    'Aku bangga banget sama kamu, Odi.',
-    'Sembilan bulan, dan aku masih sebahagia di hari pertama.',
-    'Aku janji terus belajar jadi lebih baik buat kamu.',
-    'Apa pun yang terjadi, aku di sini.',
-    'Menghitung hari menuju ketemu kamu bikin aku semangat.',
-    'Kamu bikin hal biasa jadi petualangan.',
-    'Aku sayang kamu lebih dari yang bisa kutulis di game ini.',
-    'Dikit lagi sampai... ada yang nunggu di puncak!',
-    'Hati terakhir — dan yang paling berharga: kamu.'
-  ],
+  title:'Selamat tanggal 3 yang ke-9, Sayang',
+  intro:'Kumpulin semua hati, hindari lava, ada yang nungguin kamu di puncak.',
+  npcSay:'Akhirnya kamu berhasil sayangg.',
+  skyline:'Selamat tanggal 3!',
+  checkpoints:['Kamu pasti bisa sayang!','Sayangku hebat banget udah sampe sini','Sedikit lagi cintakuu...'],
   letterTitle:'Untuk Odi 💌',
-  letter:'Selamat 9 bulan, Odi.\n\nJarak memang memisahkan kita, tapi kamu tidak pernah terasa jauh. Game kecil ini kubuat sendiri, mungkin masih ada kurangnya, tapi setiap bagiannya kutulis sambil memikirkan kamu.\n\nSampai kita bisa ketemu lagi, anggap ini pelukan dariku.\n\nI love you. ♥',
+  letter:`Selamat tanggal 3 ke-9, Sayang.
+
+Ternyata udah 9 bulan kita bareng, banyak banget hal yang kita lewati bareng-bareng, dan kalau ditanya bagaimana perasaan aku sampe hari ini? Jawabannya masih sama. Aku senang punya kamu, aku bersyukur bisa kenal kamu lebih jauh lagi, dan aku masih mau jalani banyak hal bareng kamu.
+
+Tapi aku juga tau selama menjalin hubungan ini ga selalu mulus, ga selalu baik-baik aja. Aku tau ada hal-hal yang sampe sekarang belum selesai. Aku juga tau mungkin kamu masih nyimpen rasa kecewa karena beberapa sikap aku. Dan yang paling aku sadari, hal-hal yang buat kamu kecewa itu mungkin masih terus terulang sampe sekarang.
+
+Aku kadang mikir, sebenernya aku pengen banget bisa buat kamu ngerasa tenang dalam hubungan ini. Aku pengen kamu ga perlu mempermasalahkan hal-hal yang seharusnya bisa kamu rasain dari sikap aku. Aku pengen kamu ga harus terus ngingetin tentang sesuatu yang sebenernya udah pernah kita bicarain. Tapi ternyata keinginan aku belum bisa terwujud kalo aku sendiri belum bisa bener-bener nunjukinnya. Aku ga akan bilang kalo setelah hari ini semuanya pasti berubah. Aku rasa kamu juga udah terlalu sering dengerin kalimat tentang aku yang mau berubah. Aku cuma pengen mulai perbaikin semua walau perubahannya mungkin ga bisa keliatan secara langsung, tapi aku bakal tetap berusaha jadi lebih baik buat kamu.
+
+Aku minta maaf kalo selama sembilan bulan ini ada banyak hal yang buat kamu harus lebih banyak sabar buat hadapin aku. Maaf kalo terkadang cara aku menyikapi sesuatu justru buat kamu ngerasa kalo aku ga seserius itu buat jalanin hubungan ini. Padahal bukan begitu yang aku maksud.
+
+Aku ga tau apa sekarang perasaan kamu masih sama seperti dulu atau mungkin ada bagian dari kamu yang udah mulai capek dengan keadaan kita. Aku ga mau maksain kamu buat selalu baik-baik aja. Aku cuma berharap masih ada ruang buat kita perbaiki apa yang perlu kita perbaiki.
+
+Terima kasih karna udah jadi bagian dari hidup aku. Aku masih pengen kenal kamu lebih jauh lagi, masih pengen dengerin segala cerita kamu, masih pengen berbagi hal-hal kecil yang terjadi setiap hari, dan masih pengen terus dongengin kamu setiap malam.
+
+Selamat sembilan bulan untuk kita, Sayang.
+
+I love you.`,
   letterFrom:'— Ebie'
 };
 
