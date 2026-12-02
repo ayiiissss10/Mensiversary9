@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Happy Mensive 💖 – Petualangan Kita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<canvas id="fx"></canvas>
+
+<div id="stats" class="hud">
+  <div class="chip">💖 <span id="coinTxt">0 / 0</span></div>
+  <div class="chip">⏱ <span id="timeTxt">00:00</span></div>
+  <div class="chip">🫣 <span id="deathTxt">0</span></div>
+</div>
+<button id="muteBtn" title="Musik">🔊</button>
+<div id="hint" class="hud">
+  <b>W A S D</b> / panah: jalan<br><b>Spasi</b>: lompat<br>Seret mouse / <b>Q E</b>: putar kamera<br>Scroll: zoom<br><b>F</b>: peluk (saat dekat dia)
+</div>
+<div id="toast" class="hud"></div>
+<div id="memory" class="hud"></div>
+<div id="flash"></div>
+
+<div id="rotate">
+  <div class="ph">📱</div>
+  <b>Putar HP kamu ya, Odi 💕</b>
+  <span class="s">Game ini lebih enak dimainkan dengan HP dalam posisi mendatar (landscape). Nyalakan juga rotasi otomatis di pengaturan HP jika layar tidak berputar.</span>
+  <button id="rotateSkip">Lanjut tanpa memutar</button>
+</div>
+
+<div id="stick"><div id="knob"></div></div>
+<button id="jumpBtn">LOMPAT</button>
+<button id="hugBtn">🤗 Peluk</button>
+
+<div id="overlay">
+  <div class="card" id="card">
+    <h1 id="introTitle"></h1>
+    <h2 id="introSub"></h2>
+    <p id="introText"></p>
+    <p>Pilih warna gaunmu:</p>
+    <div class="swatches" id="swatches"></div>
+    <button class="btn" id="startBtn">MULAI ♥</button>
+    <p style="font-size:13px;opacity:.85;margin-top:12px"><kbd>W A S D</kbd> jalan · <kbd>Spasi</kbd> lompat · seret layar = kamera</p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

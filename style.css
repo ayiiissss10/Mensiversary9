@@ -1,0 +1,43 @@
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%;overflow:hidden;background:#ffc9dc;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff;user-select:none;-webkit-user-select:none}
+  #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+  #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:7}
+  .hud{position:fixed;pointer-events:none;text-shadow:0 2px 0 rgba(120,30,70,.5)}
+  #stats{top:12px;left:12px;display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:rgba(160,50,100,.55);border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-weight:700;font-size:17px;white-space:nowrap}
+  #hint{top:62px;right:12px;text-align:right;font-size:13px;line-height:1.5;background:rgba(160,50,100,.45);padding:8px 12px;border-radius:12px;max-width:260px}
+  #hint b{background:rgba(255,255,255,.25);border-radius:4px;padding:0 5px}
+  #muteBtn{position:fixed;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:rgba(160,50,100,.55);color:#fff;font-size:20px;cursor:pointer;z-index:3}
+  #toast{top:68px;left:50%;transform:translateX(-50%);font-size:22px;font-weight:800;opacity:0;transition:opacity .3s;text-align:center;padding:0 12px;width:100%}
+  #memory{bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;transition:all .4s;background:rgba(255,255,255,.93);color:#8a2b5a;text-shadow:none;border:3px solid #ff7eb3;border-radius:18px;padding:12px 20px;max-width:min(92vw,460px);text-align:center;font-size:17px;line-height:1.45;font-weight:600;box-shadow:0 6px 0 rgba(200,60,120,.35)}
+  #memory small{display:block;color:#d6457f;font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:3px}
+  #memory.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  body.touch #memory{bottom:auto;top:112px}
+  #flash{position:fixed;inset:0;background:#ff6b9a;opacity:0;pointer-events:none;transition:opacity .5s}
+  #overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(120,30,80,.45);padding:16px;z-index:5}
+  #overlay.hidden{display:none}
+  .card{background:linear-gradient(160deg,#fff5fa,#ffe3ef);color:#7a2a55;border:4px solid #ff7eb3;border-radius:22px;padding:24px 26px;max-width:460px;width:100%;text-align:center;box-shadow:0 10px 0 rgba(200,60,120,.4);max-height:94vh;overflow:auto}
+  .card h1{margin:0 0 2px;font-size:32px;color:#e0457f;text-shadow:0 2px 0 #ffc2da}
+  .card h2{margin:0 0 10px;font-size:18px;color:#b45a8a;font-weight:700}
+  .card p{margin:8px 0;font-size:15px;line-height:1.55}
+  .card kbd{background:#ffd3e4;border-radius:5px;padding:1px 7px;font-family:inherit;font-weight:700;color:#8a2b5a}
+  #letterTxt{text-align:left;font-size:16px;line-height:1.65;white-space:pre-wrap;min-height:120px}
+  .swatches{display:flex;gap:10px;justify-content:center;margin:10px 0 4px}
+  .sw{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 2px #e0a0bc;cursor:pointer}
+  .sw.sel{box-shadow:0 0 0 3px #e0457f;transform:scale(1.15)}
+  .btn{margin-top:12px;font:inherit;font-weight:800;font-size:21px;color:#fff;background:#ff4f93;border:0;border-radius:999px;padding:12px 40px;cursor:pointer;box-shadow:0 5px 0 #c42d6c}
+  .btn:active{transform:translateY(3px);box-shadow:0 2px 0 #c42d6c}
+  #stick{position:fixed;left:22px;bottom:26px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.2);border:3px solid rgba(255,255,255,.55);touch-action:none;display:none;z-index:2}
+  #knob{position:absolute;left:35px;top:35px;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.75)}
+  #jumpBtn{position:fixed;right:26px;bottom:40px;width:92px;height:92px;border-radius:50%;background:rgba(255,79,147,.75);border:3px solid rgba(255,255,255,.8);font:800 16px "Trebuchet MS",sans-serif;color:#fff;display:none;z-index:2;touch-action:none}
+  body.touch #stick,body.touch #jumpBtn{display:block}
+  body.touch #hint{display:none}
+  #rotate{position:fixed;inset:0;z-index:20;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(120,30,80,.92);text-align:center;padding:24px;color:#fff}
+  #rotate .ph{font-size:72px;display:inline-block;animation:rot 2.2s ease-in-out infinite}
+  #rotate b{font-size:22px}
+  #rotate span.s{font-size:15px;opacity:.9;max-width:300px;line-height:1.5}
+  #rotate button{margin-top:6px;font:inherit;font-weight:700;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.7);border-radius:999px;padding:8px 20px;cursor:pointer}
+  @keyframes rot{0%,20%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
+  @media (orientation:portrait){body.touch:not(.norotate) #rotate{display:flex}}
+  #hugBtn{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) scale(.8);opacity:0;pointer-events:none;transition:all .25s;z-index:3;font:800 20px "Trebuchet MS",sans-serif;color:#fff;background:#ff4f93;border:3px solid #fff;border-radius:999px;padding:12px 26px;box-shadow:0 5px 0 #c42d6c;cursor:pointer}
+  #hugBtn.show{opacity:1;pointer-events:auto;transform:translateX(-50%) scale(1)}
