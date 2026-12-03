@@ -596,11 +596,8 @@ function win(){
   card.appendChild(h1);card.appendChild(p);card.appendChild(sig);card.appendChild(stat);card.appendChild(btn);
   document.getElementById('overlay').classList.remove('hidden');
   startConfetti();
-  let i=0;clearInterval(typeTimer);
-  typeTimer=setInterval(()=>{
-    i++;p.textContent=CONFIG.letter.slice(0,i);
-    if(i>=CONFIG.letter.length){clearInterval(typeTimer);sig.textContent=CONFIG.letterFrom;btn.style.display='';}
-  },38);
+  clearInterval(typeTimer);
+  p.textContent=CONFIG.letter;sig.textContent=CONFIG.letterFrom;btn.style.display='';
 }
 function buildStartCard(){
   const card=document.getElementById('card');
